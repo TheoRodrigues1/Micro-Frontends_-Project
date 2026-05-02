@@ -1,0 +1,76 @@
+/* Estilos do Micro Cardápio */
+
+.cardapio-container {
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+.cardapio-titulo {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  color: #333;
+  border-bottom: 2px solid #e67e22;
+  padding-bottom: 8px;
+}
+
+.cardapio-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cardapio-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 14px 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s;
+}
+
+.cardapio-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.cardapio-item-info {
+  flex: 1;
+  margin-right: 16px;
+}
+
+.cardapio-item-nome {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 4px;
+  color: #222;
+}
+
+.cardapio-item-descricao {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 6px;
+}
+
+.cardapio-item-preco {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #e67e22;
+}
+
+.cardapio-item-btn {
+  background-color: #e67e22;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.cardapio-item-btn:hover {
+  background-color: #cf6d17;
+}
